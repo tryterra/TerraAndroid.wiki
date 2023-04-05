@@ -1,5 +1,38 @@
 # TerraAndroid Versions
 
+### 1.4.6
+- Localise the timezone for Freestyle libre scans 
+
+### 1.4.5
+- Include Sensor State in payloads sent to Webhook for freestyle libre readings
+
+### 1.4.4
+- Updated Health Connect API and exposed functions to open, check if installed, and get granted permissions
+
+### 1.4.3
+- Introduced logging system for Freestyle libre scans for future debugging
+
+### 1.4.2
+- Introduce calibration for Pro/H Freestylelibre sensor scans
+
+### 1.4.1
+- Added payload reference to data returned when data sent to webhook
+
+### 1.4.0
+- Introduced Singleton for Terra class
+- Terra class is now renamed to TerraManager
+- Data is now returned to get functions as data payloads
+- All data getting requests now return a (success boolean), (data DataPayload), (error TerraError?)
+
+### 1.3.8
+- Fixed a bug where initConnection crashes if Health Connect is not downloaded
+
+### 1.3.7
+- Fixed a bug for Freestyle Libre Pro/H scans where the first hour were returning erratic values instead of 0
+
+### 1.3.6
+- Fixed a bug where Freestyle Libre Pro/H scans were returning same data after 2 to 3 days
+
 ### 1.3.5
 - Added support for react-native bridge where initialisation happens `onResume`
 
