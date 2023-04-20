@@ -1,5 +1,8 @@
 # TerraAndroid Versions
 
+### 1.4.7
+- Add Libre 1 calibration 
+
 ### 1.4.6
 - Localise the timezone for Freestyle libre scans 
 
