@@ -1,5 +1,8 @@
 # TerraAndroid Versions
 
+### 1.4.8
+- Fix Google Fit normalisation to app
+
 ### 1.4.7
 - Add Libre 1 calibration 
 
