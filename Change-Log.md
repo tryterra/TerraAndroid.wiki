@@ -1,5 +1,9 @@
 # TerraAndroid Versions
 
+### 1.4.9
+- Correctly initialise TerraManager everytime `Terra.instance` is called 
+- Added Trend data calibration for Libre 1 and Libre Pro
+
 ### 1.4.8
 - Fix Google Fit normalisation to app
 
