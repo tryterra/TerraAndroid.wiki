@@ -1,5 +1,11 @@
 # TerraAndroid Versions
 
+### 1.4.11
+- Add timezone to all payloads
+
+### 1.4.10
+- Sort Freestylelibre on return in ascending order according to timestamp
+
 ### 1.4.9
 - Correctly initialise TerraManager everytime `Terra.instance` is called 
 - Added Trend data calibration for Libre 1 and Libre Pro
