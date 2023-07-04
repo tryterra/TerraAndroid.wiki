@@ -1,5 +1,14 @@
 # TerraAndroid Versions
 
+### 1.4.14
+- Compute steps from steps cadence if steps not provided
+
+### 1.4.13
+- Add check auth functionality
+
+### 1.4.12
+- Make more efficient request to health connect to avoid hitting rate limits as often
+
 ### 1.4.11
 - Add timezone to all payloads
 
