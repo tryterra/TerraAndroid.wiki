@@ -1,5 +1,33 @@
 # TerraAndroid Versions
 
+### 1.4.23 
+- Fixed a bug where you may request for aggregate with 0 data types
+
+### 1.4.22
+- Update Health Connect to 1.1.0-alpha7
+- Aggregation for Speed and Nutrition_fat total has been removed due to bug on health connect API
+
+### 1.4.21
+- Fixed a bug where permissions were not correctly requested for devices under Android 14
+
+### 1.4.20
+- Fixed a bug where Health Connect permissions were not properly requested for Android 14
+
+### 1.4.19
+- Update Health Connect SDK to 1.1.0-alpha06
+
+### 1.4.18 Send FSL logs on everypoint including failure
+- Extend logging to activation and failed activations
+
+### 1.4.17
+- Added extra logging for scans on Freestylelibre sensor reading
+
+### 1.4.16
+- Fixed a bug where Freestylelibre PRO reader did may crash from activation command
+
+### 1.4.15 
+- Updated backend data models
+
 ### 1.4.14
 - Compute steps from steps cadence if steps not provided
 
