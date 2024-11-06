@@ -1,5 +1,12 @@
 # TerraAndroid Versions
 
+
+### 1.5.1
+- Fixed an issue where GoogleFit resource was defaulted to Samsung if not GoogleFit user existed
+
+### 1.5.0 
+- Added a new aggregate type: HEALTH_CONNECT
+
 ### 1.4.23 
 - Fixed a bug where you may request for aggregate with 0 data types
 
